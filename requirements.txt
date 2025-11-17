@@ -1,0 +1,20 @@
+# 晨光打卡自动化系统 - Python 依赖包列表
+# 安装方式: pip install -r requirements.txt
+
+# HTTP 请求库（必需）
+requests>=2.28.0
+
+# 定时任务调度器（实时模式必需）
+APScheduler>=3.10.0
+
+# 环境变量管理（必需 - 用于加载 .env 配置）
+python-dotenv>=1.0.0
+
+# 如果使用 Webhook 模式，需要以下之一：
+# Flask>=2.3.0          # 轻量级 Web 框架
+# fastapi>=0.100.0      # 现代 Web 框架
+# uvicorn>=0.23.0       # FastAPI 的 ASGI 服务器
+
+# 可选：数据处理和分析
+# pandas>=2.0.0         # 数据分析库（如需要处理 CSV 等）
+
